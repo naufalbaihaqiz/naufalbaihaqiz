@@ -8,20 +8,6 @@
 
 </div>
 
----
-
-## 🧑‍💻 About Me
-
-```text
-> whoami
-Naufal
-
-> status
-Learning, building, and exploring new ideas every day ⚡
-```
-
----
-
 ## 💻 Tech Stack :
 
 <div align="center">
