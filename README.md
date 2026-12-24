@@ -9,6 +9,8 @@
 
 </div>
 
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/water.png" width="100%" />
+
 ## 💻 Tech Stack
 
 <div align="center">
@@ -16,6 +18,8 @@
 <img src="https://img.shields.io/badge/ChatGPT-0d1117?style=for-the-badge&logo=openai&logoColor=3B82F6" height="36" />
 
 </div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/water.png" width="100%" />
 
 ## 📊 GitHub Stats
 
